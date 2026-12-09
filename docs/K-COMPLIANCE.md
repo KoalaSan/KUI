@@ -85,3 +85,13 @@ Los resultados deben guardarse con la fecha, commit, versión, ruta del artefact
 - Offline por defecto, sin publicidad ni suscripción salvo que la app lo declare.
 - Las copias del sistema y las conexiones externas se desactivan por defecto cuando la app lo soporte.
 - Las credenciales y keystores no se versionan; se usan variables de entorno o almacenes seguros.
+
+
+## Branding y lanzador (comprobación automatizada)
+
+- `tools/check_kui_icons.py` verifica las ocho siluetas, `data-kui-shape`, canvas
+  512×512 y rect de fondo.
+- `tools/validate_branding.py` verifica nombre de instalación, adaptativo,
+  foreground/monochrome y marcadores `kui:<app>` usando `branding/apps.json`.
+- El CI de KUI ejecuta la primera comprobación; el CI del ecosistema ejecuta la
+  segunda con los repositorios montados. Un fallo bloquea la publicación.

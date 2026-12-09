@@ -1,0 +1,20 @@
+name: branding
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate KUI silhouettes
+        run: python3 tools/check_kui_icons.py
+      - name: Validate app branding contract
+        run: python3 tools/validate_branding.py

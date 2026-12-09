@@ -1,0 +1,15 @@
+{
+  "root": "/home/koalasa/Documentos/adroid apps",
+  "apps": [
+    {"id": "kalarm", "label": "Kalarm", "manifest": "Kalarm/base/upstream/app/src/main/AndroidManifest.xml", "require_marker": false},
+    {"id": "kdiary", "label": "Kdiary", "manifest": "kdiary/app/src/main/AndroidManifest.xml", "label_resource": "brand_app_name", "require_marker": false},
+    {"id": "kgallery", "label": "Kgallery", "manifest": "Kgallery_Autonomo_V2/android/app/src/main/AndroidManifest.xml", "require_marker": false},
+    {"id": "ktransfer", "label": "Ktransfer", "manifest": "Ktransfer/app/android/app/src/main/AndroidManifest.xml", "require_marker": false},
+    {"id": "kpdf", "label": "KPDF Studio", "manifest": "KPDF-Studio/apps/pdfcraft-android/android/app/src/main/AndroidManifest.xml", "label_resource": "app_name", "require_marker": false},
+    {"id": "enforma", "label": "EnForma", "manifest": "/home/koalasa/Documentos/Proyecto predeterminado/enforma/app/src/main/AndroidManifest.xml", "require_marker": false},
+    {"id": "knotes", "label": "Knotes", "manifest": "Knotes/app/src/main/AndroidManifest.xml", "require_marker": true, "marker": "kui:knotes"},
+    {"id": "kloset", "label": "Kloset", "manifest": "Kloset/app/src/main/AndroidManifest.xml", "require_marker": true, "marker": "kui:kloset"},
+    {"id": "krutinas", "label": "Krutinas", "manifest": "Krutinas/app/src/main/AndroidManifest.xml", "require_marker": true, "marker": "kui:krutinas"},
+    {"id": "kmed", "label": "MedTimer", "manifest": "Kmed/base/upstream/app/src/main/AndroidManifest.xml", "require_marker": false}
+  ]
+}
