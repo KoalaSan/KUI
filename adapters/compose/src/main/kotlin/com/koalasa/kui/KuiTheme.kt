@@ -153,9 +153,10 @@ fun KuiTheme(
     amoled: Boolean = false,
     typography: Typography = Typography(),
     shapes: Shapes? = null,
+    colorScheme: androidx.compose.material3.ColorScheme? = null,
 ) {
     MaterialTheme(
-        colorScheme = kuiColorScheme(style, dark, accent, dynamicColor, context, amoled),
+        colorScheme = colorScheme ?: kuiColorScheme(style, dark, accent, dynamicColor, context, amoled),
         shapes = shapes ?: kuiShapes(style),
         typography = typography,
         content = content,
@@ -174,6 +175,7 @@ fun KuiTheme(
     amoled: Boolean = false,
     typography: Typography = Typography(),
     shapes: Shapes? = null,
+    colorScheme: androidx.compose.material3.ColorScheme? = null,
 ) {
     KuiTheme(
         style = style,
@@ -185,5 +187,6 @@ fun KuiTheme(
         amoled = amoled,
         typography = typography,
         shapes = shapes,
+        colorScheme = colorScheme,
     )
 }
