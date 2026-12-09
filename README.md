@@ -22,6 +22,10 @@ Lee [START_HERE.md](START_HERE.md), importa únicamente el adaptador de la tecno
 
 Ver `docs/THEMES.md`, `docs/COMPONENTS.md`, `catalog.md` y `icons-sheet.html`. Las plantillas de icono adaptativo están en `assets/android/`.
 
-## Licencia
+## Adaptadores
+
+KUI v0.2.0 incluye un adaptador Compose compilable (AAR) y un paquete Flutter con pruebas. El mecanismo versionado y reproducible está en `docs/ADAPTERS.md`: las apps fijan un commit/tag y no copian componentes a mano.
+
+## Licencias
 
 Los tokens, documentación y recursos originales de este repositorio se distribuyen bajo Apache-2.0. Las aplicaciones consumidoras conservan sus licencias y avisos upstream.

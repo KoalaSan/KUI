@@ -13,6 +13,9 @@
 - Compilación Kotlin real: `kotlinc 2.4.21` sobre los tres adaptadores Compose con el classpath de Compose del workspace (`-Xno-inline` por mezcla de versiones del caché); genera `/tmp/kui.jar` sin errores.
 - Integración verificada en Knotes v0.1.1 y Kloset v0.1.0-alpha.3 (geometría KUI, build/test y release).
 - Matriz de cumplimiento detallada en `docs/COMPLIANCE.md`, incluye bloqueos de Kgallery, KPDF, Enforma y Kmed.
+- Adaptadores versionados: `adapters/compose` (Android library AAR) y `packages/kui_flutter` (paquete Dart con pruebas). Ver `docs/ADAPTERS.md`.
+- Build real del adapter Compose: `./gradlew :adapters:compose:assembleRelease` OK (AAR).
+- Test real del paquete Flutter: `flutter test` 4/4 OK.
 
 ## Bloqueos y alcance
 

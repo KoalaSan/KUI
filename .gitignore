@@ -1,0 +1,6 @@
+# Build outputs
+**/build/
+**/.dart_tool/
+**/.gradle/
+*.iml
+.idea/

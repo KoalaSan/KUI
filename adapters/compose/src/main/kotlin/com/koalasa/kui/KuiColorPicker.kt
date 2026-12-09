@@ -70,6 +70,7 @@ private fun parseHex(value: String): Color? {
     return Color(red = r / 255f, green = g / 255f, blue = b / 255f, alpha = 1f)
 }
 
+@Composable
 private fun KuiSwatch(
     color: Color,
     selected: Boolean,
