@@ -78,6 +78,7 @@ fun kuiColorScheme(
     accent: Color? = null,
     dynamic: Boolean = false,
     context: Context? = null,
+    amoled: Boolean = false,
 ): androidx.compose.material3.ColorScheme {
     val palette = style.palette(dark)
     val base = when {
@@ -87,7 +88,7 @@ fun kuiColorScheme(
         else -> lightColorScheme()
     }
     val primary = accent ?: style.primary(dark)
-    return base.copy(
+    val scheme = base.copy(
         primary = primary,
         onPrimary = if (primary.luminance() > 0.179f) Color.Black else Color.White,
         secondary = style.secondary(dark),
@@ -97,6 +98,20 @@ fun kuiColorScheme(
         onSurface = palette.onSurface,
         surfaceVariant = palette.surface,
         onSurfaceVariant = palette.onSurface,
+    )
+    if (!amoled) return scheme
+    return scheme.copy(
+        background = Color.Black,
+        onBackground = Color.White,
+        surface = Color.Black,
+        onSurface = Color.White,
+        surfaceContainerLowest = Color.Black,
+        surfaceContainerLow = Color(0xFF0B0B0B),
+        surfaceContainer = Color(0xFF111111),
+        surfaceContainerHigh = Color(0xFF191919),
+        surfaceContainerHighest = Color(0xFF212121),
+        surfaceBright = Color(0xFF212121),
+        surfaceDim = Color.Black,
     )
 }
 
@@ -135,11 +150,14 @@ fun KuiTheme(
     accent: Color? = null,
     dynamicColor: Boolean = false,
     context: android.content.Context? = null,
+    amoled: Boolean = false,
+    typography: Typography = Typography(),
+    shapes: Shapes? = null,
 ) {
     MaterialTheme(
-        colorScheme = kuiColorScheme(style, dark, accent, dynamicColor, context),
-        shapes = kuiShapes(style),
-        typography = Typography(),
+        colorScheme = kuiColorScheme(style, dark, accent, dynamicColor, context, amoled),
+        shapes = shapes ?: kuiShapes(style),
+        typography = typography,
         content = content,
     )
 }
@@ -153,6 +171,9 @@ fun KuiTheme(
     accent: Color? = null,
     dynamicColor: Boolean = false,
     context: android.content.Context? = null,
+    amoled: Boolean = false,
+    typography: Typography = Typography(),
+    shapes: Shapes? = null,
 ) {
     KuiTheme(
         style = style,
@@ -161,5 +182,8 @@ fun KuiTheme(
         accent = accent,
         dynamicColor = dynamicColor,
         context = context,
+        amoled = amoled,
+        typography = typography,
+        shapes = shapes,
     )
 }
