@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="kui_style" type="attr" format="enum">
+        <enum name="minimal" value="0" />
+        <enum name="egirl" value="1" />
+        <enum name="kawaii" value="2" />
+    </item>
+    <dimen name="kui_touch_target">48dp</dimen>
+</resources>

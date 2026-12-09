@@ -1,0 +1,11 @@
+name: Validate KUI
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.x' }
+      - run: python -m json.tool tokens/kui.tokens.json >/dev/null
+      - run: test -n "$(find assets/icons -name '*.svg' -print -quit)"
