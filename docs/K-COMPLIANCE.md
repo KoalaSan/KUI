@@ -40,8 +40,8 @@ Este documento es la lista de verificación común. No sustituye las reglas de G
 | Kdiary | Kotlin/Compose | 2.2.2-kdiary.4 | 36 | FOSS/test | Build OK; KUI integrado |
 | EnForma | Kotlin/Compose | 3.5.0 / 18 | 35 | sin keystore en repo | Build OK; KUI integrado |
 | KPDF Studio | Kotlin/Rust | 0.1.0-beta.9 / 10009 | 36 | clave de env/debug | Build debug arm64 OK; KUI integrado |
-| Ktransfer | Flutter/Rust | verificar | verificar | verificar | Pendiente integración KUI |
-| Kgallery | Flutter/Dart | verificar | verificar | verificar | Pendiente integración KUI |
+| Ktransfer | Flutter/Rust | 1.19.0 / 65 | verificar | debug | KUI picker integrado; build bloqueado por plugin Gradle 25.0.3 |
+| Kgallery | Flutter/Dart | verificar | verificar | debug | KUI picker integrado; pub get bloqueado por dependencia git inexistente |
 | Knotes | Kotlin/Compose | 0.1.1 / 17 | verificar | publicado | Build/publicado previo |
 | Krutinas | Kotlin | 2.0.0-dev.8 | verificar | verificar | Build previo |
 | Kloset | Kotlin | 0.1.0-alpha.3 / 3 | verificar | verificar | Build previo |
@@ -76,7 +76,8 @@ Los resultados deben guardarse con la fecha, commit, versión, ruta del artefact
 
 - **EnForma:** no hay keystore de release en el repositorio; la firma original no se puede recuperar sin credenciales o el material de firma. Se continúa con debug/preview y se documenta.
 - **Kmed:** no se localizó un repositorio autorizado `KoalaSan/Kmed` en GitHub; el snapshot local es `1fa30b0` (MedTimer base + staging). No se publica ni se se inicializa un repo nuevo sin autorización.
-- **Ktransfer/Kgallery:** integración KUI Flutter pendiente de habilitar el paquete y verificar el build.
+- **Ktransfer:** selector KUI integrado y `flutter pub get`/analyze OK; `flutter build` bloqueado por `dev.flutter.flutter-plugin-loader` 25.0.3 con Flutter 3.41.9/Gradle 8.14.7.
+- **Kgallery:** selector KUI integrado; `flutter pub get` bloqueado por la dependencia git `deckerst/flutter_google_charts` (repositorio no encontrado).
 
 ## 6. Reglas de privacidad y datos
 
