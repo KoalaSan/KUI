@@ -3,4 +3,5 @@
 **/.dart_tool/
 **/.gradle/
 *.iml
-.idea/
+.idea/__pycache__/
+*.pyc
