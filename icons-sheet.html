@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KUI — hoja de iconos</title>
+<style>
+:root { color-scheme: light dark; --fg: CanvasText; --bg: Canvas; --muted: GrayText; --line: color-mix(in srgb, currentColor 18%, transparent); --card: Canvas; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 32px; font: 16px/1.5 system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+header { max-width: 1100px; margin: 0 auto 24px; }
+h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 44px); }
+h2 { margin: 0 0 4px; font-size: 18px; }
+p { margin: 0 0 4px; color: var(--muted); }
+code { font: 13px/1.4 ui-monospace, monospace; }
+.grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+.card.feature { grid-column: span 2; }
+.icon { height: 120px; display: grid; place-items: center; margin-bottom: 12px; }
+.icon svg { width: 96px; height: 96px; }
+.note { max-width: 1100px; margin: 24px auto 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+<h1>KUI · familia de iconos</h1>
+<p>Geometría común y símbolos diferenciados por función. SVG originales, recursos Play y base para adaptativos/monocromáticos.</p>
+</header>
+<main class="grid">
+<article class="card">
+<div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#315C55"/><path d="M150 340h212M176 300V220c0-58 35-96 80-96s80 38 80 96v80l28 40H148l28-40Z" fill="none" stroke="#fff" stroke-width="28" stroke-linejoin="round"/><path d="M236 392c8 18 32 18 40 0" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"/></svg>
+</div>
+<h2>KALARM</h2>
+<p><code>assets/icons/kalarm.svg</code></p>
+</article><article class="card">
+<div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#B04775"/><path d="M160 122h192v268H160zM200 122v268M236 190h78M236 244h78M236 298h54" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M190 164h-30" stroke="#fff" stroke-width="26" stroke-linecap="round"/></svg>
+</div>
+<h2>KDIARY</h2>
+<p><code>assets/icons/kdiary.svg</code></p>
+</article><article class="card">
+<div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#D43D78"/><rect x="118" y="126" width="276" height="260" rx="28" fill="none" stroke="#fff" stroke-width="28"/><circle cx="208" cy="210" r="24" fill="#fff"/><path d="m142 350 82-86 58 54 42-38 46 70" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+<h2>KGALLERY</h2>
+<p><code>assets/icons/kgallery.svg</code></p>
+</article><article class="card">
+<div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#315C55"/><path d="M116 354h280L262 238c-10-9-10-24 0-33l18-18c13-13 13-34 0-47l-24-24-24 24c-13 13-13 34 0 47l18 18c10 9 10 24 0 33L116 354Z" fill="none" stroke="#fff" stroke-width="26" stroke-linejoin="round"/><path d="M104 380h304" stroke="#fff" stroke-width="26" stroke-linecap="round"/></svg>
+</div>
+<h2>KLOSET</h2>
+<p><code>assets/icons/kloset.svg</code></p>
+</article><article class="card">
+<div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#B04775"/><path d="M220 130h72v90h90v72h-90v90h-72v-90h-90v-72h90z" fill="none" stroke="#fff" stroke-width="28" stroke-linejoin="round"/></svg>
+</div>
+<h2>KMED</h2>
+<p><code>assets/icons/kmed.svg</code></p>
+</article><article class="card">
+<div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#7A2C91"/><path d="M150 110h158l54 54v238H150z" fill="none" stroke="#fff" stroke-width="28" stroke-linejoin="round"/><path d="M308 110v64h54M195 238h122M195 292h122M195 346h76" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"/></svg>
+</div>
+<h2>KNOTES</h2>
+<p><code>assets/icons/knotes.svg</code></p>
+</article><article class="card">
+<div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#7A2C91"/><path d="M256 126c78 0 130 47 130 112 0 94-93 148-130 148s-130-54-130-148c0-65 52-112 130-112Z" fill="none" stroke="#fff" stroke-width="28"/><path d="M194 252c35-30 89-30 124 0M204 316c29 18 75 18 104 0" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"/></svg>
+</div>
+<h2>KRUTINAS</h2>
+<p><code>assets/icons/krutinas.svg</code></p>
+</article><article class="card">
+<div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#6E63A6"/><path d="M132 190h218l-55-55M380 190l-55 55M380 322H162l55-55M132 322l55 55" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+<h2>KTRANSFER</h2>
+<p><code>assets/icons/ktransfer.svg</code></p>
+</article>
+<article class="card feature">
+<div class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#315C55"/><path d="M150 340h212M176 300V220c0-58 35-96 80-96s80 38 80 96v80l28 40H148l28-40Z" fill="none" stroke="#fff" stroke-width="28" stroke-linejoin="round"/><path d="M236 392c8 18 32 18 40 0" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"/></svg>
+</div>
+<h2>PLAY / 512</h2>
+<p><code>assets/play/icon-512.svg</code></p>
+</article>
+</main>
+<p class="note"><strong>Uso:</strong> los SVG sirven de fuente para íconos adaptativos (foreground/background), monocromáticos y Play Store. No se sustituyen diseños ya validados por las apps.</p>
+</body>
+</html>

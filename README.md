@@ -16,6 +16,12 @@ KUI no contiene datos de usuario, cuentas, telemetría ni servicios de pago.
 
 Lee [START_HERE.md](START_HERE.md), importa únicamente el adaptador de la tecnología del proyecto y conserva el `applicationId`, la firma y las migraciones existentes. Consulta [docs/COMPONENTS.md](docs/COMPONENTS.md) y [docs/THEMES.md](docs/THEMES.md) antes de extraer código de una app.
 
+## Compilable Compose (0.2.0)
+
+`adapters/compose/KuiTheme.kt` aporta `KuiTheme`, `kuiColorScheme`, `kuiMetrics`, `kuiShapes` y `KuiMotion`. `KuiComponents.kt` incluye tarjetas, filas de ajustes, estados vacíos/errores/loading y selectores de estilo/modo. `KuiColorPicker.kt` implementa HEX validado, rueda HSV, favoritos, recientes, Material You, vista previa y reset.
+
+Ver `docs/THEMES.md`, `docs/COMPONENTS.md`, `catalog.md` y `icons-sheet.html`. Las plantillas de icono adaptativo están en `assets/android/`.
+
 ## Licencia
 
 Los tokens, documentación y recursos originales de este repositorio se distribuyen bajo Apache-2.0. Las aplicaciones consumidoras conservan sus licencias y avisos upstream.

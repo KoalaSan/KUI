@@ -1,20 +1,176 @@
 {
   "$schema": "https://json.schemastore.org/design-tokens.json",
   "kui": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "styles": {
-      "minimal": { "radius": "12dp", "stroke": "1dp", "motionScale": 1.0, "fontFamily": "system" },
-      "egirl": { "radius": "8dp", "stroke": "2dp", "motionScale": 1.0, "fontFamily": "system-monospace" },
-      "kawaii": { "radius": "24dp", "stroke": "1dp", "motionScale": 0.85, "fontFamily": "system-rounded" }
+      "minimal": {
+        "radius": "12dp",
+        "stroke": "1dp",
+        "motionScale": 1.0,
+        "fontFamily": "system"
+      },
+      "egirl": {
+        "radius": "8dp",
+        "stroke": "2dp",
+        "motionScale": 1.0,
+        "fontFamily": "system-monospace"
+      },
+      "kawaii": {
+        "radius": "24dp",
+        "stroke": "1dp",
+        "motionScale": 0.85,
+        "fontFamily": "system-rounded"
+      }
     },
-    "space": { "xs": "4dp", "sm": "8dp", "md": "16dp", "lg": "24dp", "xl": "32dp" },
+    "space": {
+      "xs": "4dp",
+      "sm": "8dp",
+      "md": "16dp",
+      "lg": "24dp",
+      "xl": "32dp"
+    },
     "touchTarget": "48dp",
     "colors": {
-      "minimal": { "light": { "primary": "#315C55", "background": "#FAFAF7", "surface": "#FFFFFF", "onSurface": "#1B1D1B" }, "dark": { "primary": "#9DD5C8", "background": "#121414", "surface": "#1B1F1E", "onSurface": "#E6E9E6" } },
-      "egirl": { "light": { "primary": "#7A2C91", "secondary": "#D43D78", "background": "#FFF7FC", "surface": "#FFFFFF", "onSurface": "#241B25" }, "dark": { "primary": "#E7A8FF", "secondary": "#FF8DBB", "background": "#171119", "surface": "#251A29", "onSurface": "#F8EAF6" } },
-      "kawaii": { "light": { "primary": "#B04775", "secondary": "#6E63A6", "background": "#FFF8FB", "surface": "#FFFFFF", "onSurface": "#2A2027" }, "dark": { "primary": "#FFB0CF", "secondary": "#C7B9FF", "background": "#1D151B", "surface": "#2B2028", "onSurface": "#FFEAF3" } }
+      "minimal": {
+        "light": {
+          "primary": "#315C55",
+          "background": "#FAFAF7",
+          "surface": "#FFFFFF",
+          "onSurface": "#1B1D1B"
+        },
+        "dark": {
+          "primary": "#9DD5C8",
+          "background": "#121414",
+          "surface": "#1B1F1E",
+          "onSurface": "#E6E9E6"
+        }
+      },
+      "egirl": {
+        "light": {
+          "primary": "#7A2C91",
+          "secondary": "#D43D78",
+          "background": "#FFF7FC",
+          "surface": "#FFFFFF",
+          "onSurface": "#241B25"
+        },
+        "dark": {
+          "primary": "#E7A8FF",
+          "secondary": "#FF8DBB",
+          "background": "#171119",
+          "surface": "#251A29",
+          "onSurface": "#F8EAF6"
+        }
+      },
+      "kawaii": {
+        "light": {
+          "primary": "#B04775",
+          "secondary": "#6E63A6",
+          "background": "#FFF8FB",
+          "surface": "#FFFFFF",
+          "onSurface": "#2A2027"
+        },
+        "dark": {
+          "primary": "#FFB0CF",
+          "secondary": "#C7B9FF",
+          "background": "#1D151B",
+          "surface": "#2B2028",
+          "onSurface": "#FFEAF3"
+        }
+      }
     },
-    "appearance": { "theme": "minimal", "mode": "system", "accentSource": "style", "accentHex": null, "useMaterialYou": true, "recentAccents": [], "favoriteAccents": [] },
-    "accessibility": { "minContrast": 4.5, "largeTextScale": 1.3, "reduceMotion": false }
+    "appearance": {
+      "theme": "minimal",
+      "mode": "system",
+      "accentSource": "style",
+      "accentHex": null,
+      "useMaterialYou": true,
+      "recentAccents": [],
+      "favoriteAccents": []
+    },
+    "accessibility": {
+      "minContrast": 4.5,
+      "largeTextScale": 1.3,
+      "reduceMotion": false
+    },
+    "typography": {
+      "family": {
+        "minimal": "system",
+        "egirl": "system-monospace",
+        "kawaii": "system-rounded"
+      },
+      "scale": {
+        "display": "48sp",
+        "title": "24sp",
+        "body": "16sp",
+        "label": "12sp"
+      },
+      "lineHeight": {
+        "display": "56",
+        "title": "32",
+        "body": "24",
+        "label": "16"
+      },
+      "weight": {
+        "regular": 400,
+        "medium": 500,
+        "bold": 700
+      }
+    },
+    "elevation": {
+      "none": "0dp",
+      "raised": "1dp",
+      "card": "2dp",
+      "modal": "4dp"
+    },
+    "focus": {
+      "ring": "2dp",
+      "ringColor": "#315C55",
+      "offset": "2dp"
+    },
+    "motion": {
+      "durationShort": "150ms",
+      "durationBase": "250ms",
+      "durationLong": "350ms",
+      "easeStandard": "standard",
+      "easeEmphasized": "emphasized",
+      "reducedMotion": "none"
+    },
+    "state": {
+      "press": "overlay 8%",
+      "focus": "overlay 12%",
+      "disabled": "overlay 38%",
+      "selected": "overlay 12%"
+    },
+    "componentDefaults": {
+      "button": {
+        "height": "40dp",
+        "minHeight": "48dp",
+        "shape": "radius",
+        "paddingHorizontal": "16dp"
+      },
+      "card": {
+        "shape": "radius",
+        "padding": "16dp",
+        "elevation": "card"
+      },
+      "textField": {
+        "shape": "radius",
+        "fill": "true",
+        "minHeight": "56dp"
+      },
+      "dialog": {
+        "shape": "radius",
+        "padding": "24dp"
+      },
+      "settingsRow": {
+        "minHeight": "56dp",
+        "paddingHorizontal": "16dp"
+      },
+      "colorPicker": {
+        "wheelSize": "240dp",
+        "swatch": "40dp",
+        "hexHeight": "48dp"
+      }
+    }
   }
 }
