@@ -91,7 +91,7 @@ ThemeData kuiThemeData({
     useMaterial3: true,
     colorScheme: scheme,
     scaffoldBackgroundColor: scheme.background,
-    cardTheme: CardThemeData(
+    cardTheme: CardTheme(
       color: scheme.surface,
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(radius)),
