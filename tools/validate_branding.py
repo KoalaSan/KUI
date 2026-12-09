@@ -84,7 +84,9 @@ def check_app(root: Path, app: dict) -> None:
     if not manifest.exists():
         fail(f"{app['id']}: missing manifest {app['manifest']}")
     text = manifest.read_text(encoding="utf-8", errors="ignore")
-    label_ref = MANIFEST_RE.search(text)
+    application_tag = re.search(r"<application\b[^>]*>", text, re.S)
+    label_match = MANIFEST_RE.search(application_tag.group(0)) if application_tag else None
+    label_ref = label_match or MANIFEST_RE.search(text)
     if not label_ref:
         fail(f"{app['id']}: manifest has no android:label")
     label = label_ref.group(1)
@@ -103,15 +105,22 @@ def check_app(root: Path, app: dict) -> None:
     if label != app["label"]:
         fail(f"{app['id']}: installed label is {label!r}, expected {app['label']!r}")
 
-    adaptive_files = list((app_dir / "res").glob("mipmap-anydpi*/ic_launcher.xml"))
+    icon_ref = re.search(r'android:icon="([^"]*)"', text)
+    icon_name = (icon_ref.group(1).split("/", 1)[-1] if icon_ref else "ic_launcher")
+    resource_roots = [app_dir / "res"] + [root / rel for rel in app.get("resource_roots", [])]
+    adaptive_files = []
+    for resource_root in resource_roots:
+        adaptive_files = list(resource_root.glob(f"mipmap-anydpi*/{icon_name}.xml"))
+        if adaptive_files:
+            break
     if not adaptive_files:
-        fail(f"{app['id']}: no adaptive ic_launcher.xml")
+        fail(f"{app['id']}: no adaptive {icon_name}.xml")
     adaptive = adaptive_files[0].read_text(encoding="utf-8", errors="ignore")
+    res = next((r for r in resource_roots if (r / "drawable").exists() or any(r.rglob(f"{icon_name}.xml"))), resource_roots[0])
     refs = DRAWABLE_RE.findall(adaptive)
     if not refs:
         fail(f"{app['id']}: adaptive icon has no drawables")
-    res = app_dir / "res"
-    resolved = [(ref, resolve_drawable(res, ref)) for ref in refs]
+    resolved = [(ref, next((resolve_drawable(root, ref) for root in resource_roots if resolve_drawable(root, ref)), None)) for ref in refs]
     missing = [ref for ref, path in resolved if path is None and not ref.startswith("@color/")]
     if missing:
         fail(f"{app['id']}: adaptive drawables not found: {', '.join(missing)}")
@@ -129,10 +138,6 @@ def main() -> int:
     if not root.is_dir():
         fail(f"workspace root not found: {root}")
     for app in spec["apps"]:
-        if app["id"] == "kmed":
-            # MedTimer keeps its upstream identity until the Kmed branding pass.
-            print(f"SKIP {app['id']:10} upstream MedTimer identity (branding pending)")
-            continue
         check_app(root, app)
     print("OK branding contract")
     return 0
