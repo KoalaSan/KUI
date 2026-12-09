@@ -12,6 +12,7 @@
 - Validación: JSON de tokens y todos los SVG parsean como XML; hoja de iconos generada.
 - Compilación Kotlin real: `kotlinc 2.4.21` sobre los tres adaptadores Compose con el classpath de Compose del workspace (`-Xno-inline` por mezcla de versiones del caché); genera `/tmp/kui.jar` sin errores.
 - Integración verificada en Knotes v0.1.1 y Kloset v0.1.0-alpha.3 (geometría KUI, build/test y release).
+- Matriz de cumplimiento detallada en `docs/COMPLIANCE.md`, incluye bloqueos de Kgallery, KPDF, Enforma y Kmed.
 
 ## Bloqueos y alcance
 
