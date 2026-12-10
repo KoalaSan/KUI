@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/design-tokens.json",
   "kui": {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "styles": {
       "minimal": {
         "radius": "12dp",
