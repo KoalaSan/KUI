@@ -11,7 +11,7 @@ Fecha: 2026-12-10 (CET)
 | Ktransfer | v0.1.0-alpha.6 (1.19.1+655) | `ce254fa8` | `ktransfer-1.19.1+655.apk` | release publicada |
 | Kdiary | kdiary-v2.2.2-kdiary.4.1 | `779489a` | `kdiary-...-manual-universal.apk` y debug universal | release publicada |
 | Kmed | v1.26.7-kmed.3 | `d055806` | `kmed-...-debug.apk` / foss-debug | release publicada |
-| Knotes | v0.1.3 | `9a61c77` (código) | `knotes-0.1.3-fdroid-release.apk` | `assembleFdroidRelease` OK, firmado |
+| Knotes | v0.1.3 | `e153923` (código) | `knotes-0.1.3-fdroid-release.apk` | `assembleFdroidRelease` OK, firmado |
 | KPDF Studio | kpdf-studio-0.1.0-beta.10-debug | `703646f` | `kpdf-studio-0.1.0-beta.10-debug.apk` | release publicada |
 | Kalarm | v1.0.9 | `e6f4190` | `kalarm-1.0.9-debug.apk` | release publicada |
 | Enforma | v3.5.0 | `a0edb35` | `enforma-kui.apk` | release publicada |
