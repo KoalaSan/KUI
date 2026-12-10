@@ -91,12 +91,6 @@ ThemeData kuiThemeData({
     useMaterial3: true,
     colorScheme: scheme,
     scaffoldBackgroundColor: scheme.background,
-    cardTheme: CardTheme(
-      color: scheme.surface,
-      margin: EdgeInsets.zero,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(radius)),
-      clipBehavior: Clip.antiAlias,
-    ),
     appBarTheme: AppBarTheme(
       backgroundColor: scheme.surface,
       foregroundColor: scheme.onSurface,
