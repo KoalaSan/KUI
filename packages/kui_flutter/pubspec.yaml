@@ -1,6 +1,6 @@
 name: kui_flutter
-version: 0.2.0
-description: "KUI v0.2.0 Flutter adapter: tokens, themes, components and color picker."
+version: 0.3.0
+description: "KUI v0.3.0 Flutter adapter: tokens, themes, components, color picker and universal settings."
 publish_to: none
 environment:
   sdk: ">=3.0.0 <4.0.0"

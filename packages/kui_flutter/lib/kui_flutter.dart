@@ -1,3 +1,11 @@
 export 'src/kui_theme.dart';
 export 'src/kui_components.dart';
 export 'src/kui_color_picker.dart';
+export 'src/kui_accent_picker.dart';
+export 'src/settings/kui_settings_models.dart';
+export 'src/settings/kui_settings_profile.dart';
+export 'src/settings/kui_settings_catalog.dart';
+export 'src/settings/kui_settings_store.dart';
+export 'src/settings/kui_settings_controller.dart';
+export 'src/settings/kui_settings_theme.dart';
+export 'src/settings/kui_settings_widgets.dart';
