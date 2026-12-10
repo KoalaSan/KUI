@@ -23,6 +23,7 @@ Fecha: 2026-12-10 (CET)
 ### Knotes (nuevo en esta fase)
 - Visor de imágenes incrustadas con vista completa y botón de cierre.
 - Tocar una imagen abre el visor; la imagen permanece en `filesDir` y se carga con Coil.
+- Franja de miniaturas en el editor con las fotos adjuntas (no solo el nombre del archivo); tocar una miniatura abre el visor.
 - Sharesheet con el texto de la nota y **todas** las imágenes adjuntas (`ACTION_SEND` + `EXTRA_STREAM` + `FileProvider`).
 - Exportación a PDF, texto y PNG desde el menú “Más”, usando el selector de documentos del sistema.
 - PDF con paginación, texto envuelto y imágenes; PNG con título, texto e imágenes.
@@ -75,7 +76,7 @@ Fecha: 2026-12-10 (CET)
 - Kloset: https://github.com/KoalaSan/Kloset/releases/download/v0.1.0-alpha.4/kloset-0.1.0-alpha.4.apk
 
 SHA-256 Knotes 0.1.3 (firmado):
-`4942715fe0945c46d6392dc5459837b2513a5c7d9ab79672b979be117ab29bcb`
+`326d7404df750e0a24bfd7b59c9b60e63e9285967c29410dd05032d88ffc6a41`
 
 ## 6. Bloqueos reales y pendientes manuales
 - Knotes: el APK de release está firmado con el keystore de depuración de Android (mismo certificado que Knotes 0.1.1), no con una clave de producción. Es válido para actualizar instalaciones debug previas y pruebas manuales; para distribución permanente hay que configurar firma de release.
