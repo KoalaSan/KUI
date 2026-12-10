@@ -78,7 +78,7 @@ SHA-256 Knotes 0.1.3 (firmado):
 `4942715fe0945c46d6392dc5459837b2513a5c7d9ab79672b979be117ab29bcb`
 
 ## 6. Bloqueos reales y pendientes manuales
-- Knotes: el APK de release está firmado con el keystore de depuración de Android, no con una clave de producción. Es válido para pruebas manuales; para distribución permanente hay que configurar firma de release.
+- Knotes: el APK de release está firmado con el keystore de depuración de Android (mismo certificado que Knotes 0.1.1), no con una clave de producción. Es válido para actualizar instalaciones debug previas y pruebas manuales; para distribución permanente hay que configurar firma de release.
 - Knotes: el visor de imágenes es de pantalla completa; la versión de Compose disponible no expone `zoomable`, así que el “zoom” es ampliación a pantalla completa, no gesto de pellizco.
 - KUI: el sistema de ajustes es una librería opt-in; no todas las apps lo han migrado todavía. Cada app debe añadir su `KuiSettingsProfile` y exponer `KuiSettingsScreen`.
 - Varios APK publicados son debug/manual, no builds de Play. No se ha publicado en Google Play.
